@@ -8,10 +8,10 @@ const FileHandler = preload("res://FileHandler.gd")
 # Variables that store informations about ui scaling
 # This dictionary holds the left and right margin for the main button for every ui-scale
 const button_margin = {
-	0: {"left": 292, "right": 318}, # small
-	1: {"left": 323, "right": 352}, # normal
-	2: {"left": 361, "right": 394}, # large
-	3: {"left": 395, "right": 431}  # larger
+	0: {"left": 300, "right": 326}, # small
+	1: {"left": 332, "right": 361}, # normal
+	2: {"left": 371, "right": 404}, # large
+	3: {"left": 406, "right": 442}  # larger
 }
 
 const minimap_scale = {
